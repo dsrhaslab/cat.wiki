@@ -15,7 +15,7 @@ It is composed of two submodules:
 The CaSolver adds the inferred similarity information (_i.e._, a list of similar events) to the original trace data (provided by [Falcon-Solver](https://github.com/dsrhaslab/cat/wiki/Falcon-Solver)), and output a new file to fed to [Falcon-Visualizer](https://github.com/dsrhaslab/cat/wiki/Falcon-Visualizer).
 
 
-### Implementations
+## Implementations
 
 CaSolver has two implementations:
 
