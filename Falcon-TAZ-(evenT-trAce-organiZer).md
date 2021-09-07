@@ -1,4 +1,4 @@
-# Falcon TAZ (evenT trAce organiZer) 
+## Overview
 ![alt text](https://upload.wikimedia.org/wikipedia/en/c/c4/Taz-Looney_Tunes.svg)
 
 TAZ is the component of Falcon responsible for organizing the events traced during an execution into data structures that enable and ease posterior analyses. TAZ receives as input an event trace in JSON format and exposes an object `TraceProcessor` that allows accessing the different events according to their type. 
