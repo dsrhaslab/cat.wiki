@@ -1,4 +1,4 @@
-# Overview 
+## Overview 
 
 Falcon Solver uses symbolic constraint solving to order a set of distributed events according to their *happens-before* relationship [1]. There exists a happens-before relationship between two events **A** and **B** if **A** causally precedes **B**. Any two events **A'** and **B'** that are not ordered by a happens-before dependency are said to be *concurrent*. 
 
