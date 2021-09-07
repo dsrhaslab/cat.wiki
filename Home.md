@@ -16,7 +16,7 @@ Its design enables the capture of detailed information related to I/O network an
 CaT extends [Falcon](https://ieeexplore.ieee.org/abstract/document/8416513/)’s architecture to analyze data in transit and at rest while providing further information about the targeted system. 
 
 <p align="center">
-  <img width="800" src="CAT-architecture.png">
+  <img width="900" src="https://github.com/dsrhaslab/cat/blob/main/imgs/CAT-architecture.png?raw=true">
 </p>
 
 Namely, CaT includes the following main components:
