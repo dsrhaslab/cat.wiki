@@ -7,7 +7,7 @@ Falcon-Visualizer is built on top of [vuejs](http://vuejs-templates.github.io/we
 A color-based scheme is used to visually pinpoint I/O events handling near-similar data. Namely, with the similarity information found by the [CaSolver](https://github.com/dsrhaslab/cat/wiki/CaSolver) component, the Falcon-Visualizer represents similar events with the same color.
 
 <p align="right">
-  <img width="850" src="visualizer-output.png">
+  <img src="https://github.com/dsrhaslab/cat/blob/main/imgs/visualizer-output.png?raw=true" >
 </p>
 
 ## Installation 
@@ -36,7 +36,7 @@ npm run build
 A Storage-based representation, focusing only on disk events, can be accessed at `http://localhost:8080/storage.html`.
 
 <p align="center">
-  <img width="600" src="visualizer-output-storage.png">
+  <img width="600" src="https://github.com/dsrhaslab/cat/blob/main/imgs/visualizer-output-storage.png?raw=true">
 </p>
 
 ### Examples
