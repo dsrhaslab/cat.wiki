@@ -3,7 +3,7 @@
 The CaSolver module is responsible for analyzing the content of each event, which can either be signatures (hash sums) or full data buffers.
 
 <p align="center">
-  <img width="400" src="CASolver-architecture.png">
+  <img width="400" src="https://github.com/dsrhaslab/cat/blob/main/imgs/CaSolver-architecture.png?raw=true">
 </p>
 
 ## Components
