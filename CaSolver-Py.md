@@ -1,13 +1,12 @@
-# CASolver-Python
-Python version of [CASolver](https://github.com/dsrhaslab/cat/wiki/CaSolver)
+## Overview
 
-## Getting Started
+CaSolver-Py is the Python version of [CASolver](https://github.com/dsrhaslab/cat/wiki/CaSolver)
 
-### Requirements
+## Requirements
 
 * Python 3.8 (with pip support)
 
-### Installation
+## Installation
 
 1. Run `sudo pip install -e .` to install it locally and to make `casolver-py available globally.
 
