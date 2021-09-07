@@ -1,10 +1,10 @@
-# Welcome to Cat
+# Welcome to CaT
 
 
-CAT is a black-box content-aware tracing and analysis framework. 
+CaT is a black-box content-aware tracing and analysis framework. 
 It analyzes distributed systems in a non-intrusive way, highlighting how their components interact with each other and how data flows through the system. 
 
-Its design enables the capture of detailed information related to I/O network and disk events, such as the context of the request and the data processed by the event. With this information, CAT proposes an analysis of the event's content based on their similarity, allowing the detection of data flow patterns that are not visible when inspecting only the context of events.
+Its design enables the capture of detailed information related to I/O network and disk events, such as the context of the request and the data processed by the event. With this information, CaT proposes an analysis of the event's content based on their similarity, allowing the detection of data flow patterns that are not visible when inspecting only the context of events.
 
 ## Features
 
@@ -13,15 +13,15 @@ Its design enables the capture of detailed information related to I/O network an
 
 ## How it works
 
-CAT extends [Falcon](https://github.com/fntneves/falcon)’s architecture to analyze data in transit and at rest while providing further information about the targeted system. 
+CaT extends [Falcon](https://ieeexplore.ieee.org/abstract/document/8416513/)’s architecture to analyze data in transit and at rest while providing further information about the targeted system. 
 
 <p align="center">
   <img width="800" src="CAT-architecture.png">
 </p>
 
-Namely, CAT includes the following main components:
+Namely, CaT includes the following main components:
 
 - **CaTracer** responsible for tracing events of interest (_e.g. start, end, send, receive, read, write, etc_) at runtime. There are currently two different implementations of CaTrace: one based on the eBPF technology (__CatBpf__) and another based on the Strace tool (__CatStrace__).
-- **Falcon-solver** combines the events into a global execution trace that preserves causality. This is achieved by *i)* building a symbolic constraint model that encodes the *happens-before* relationships between events, *ii)* using an SMT solver to solve the constraints and assign a logical clock to each event such that all causal dependencies are satisfied.
+- **Falcon-Solver** combines the events into a global execution trace that preserves causality. This is achieved by *i)* building a symbolic constraint model that encodes the *happens-before* relationships between events, *ii)* using an SMT solver to solve the constraints and assign a logical clock to each event such that all causal dependencies are satisfied. This component is identical to the one provided by the [Falcon project](https://github.com/fntneves/falcon), with the exception of some minor design modifications to support the CaTlog file as input and to include the parsing of storage events metadata.
 - **CaSolver** applies data similarity estimation algorithms to find events that have a high probability of operating over the same data flow. CaSolver was implemented in two different languages: _Go_ (__CaSolver-Go__ - to use when tracing with CatBpf) and _Python_  (__CaSolver-Py__ - to use when tracing with CatStrace).
-- **Falcon-visualizer** draws a space-time diagram that enables the visual analysis of the whole execution.
+- **Falcon-visualizer** draws a space-time diagram that enables the visual analysis of the whole execution. This component is a modified version of the visualizer provided by the [Falcon project](https://github.com/fntneves/falcon).
