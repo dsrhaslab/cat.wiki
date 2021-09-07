@@ -34,7 +34,7 @@
   <ul>
     <li> [[ Requirements | Getting-Started#Requirements ]]</li>
     <li> [[ Git Clone | Getting-Started#Clone-Cat-Repository ]]</li>
-    <li>[[ Installation | Getting-Started#Install-Cat's-components ]]</li>
+    <li>[[ Installation | Getting-Started#Getting-Started#install-cats-components ]]</li>
     <ul>
       <li>[[ Install CaTracer | Getting-Started#Install-the-CaTracer-component ]]</li>
       <li>[[ Install Falcon-Solver | Getting-Started#Install-the-Falcon-Solver-component ]]</li>
