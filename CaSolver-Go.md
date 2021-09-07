@@ -1,13 +1,13 @@
-# CASolver-Go
-Go version of [CASolver](https://github.com/dsrhaslab/cat/wiki/CaSolver)
+## Overview
 
-## Getting Started
+CaSolver-Go is the Go version of [CASolver](https://github.com/dsrhaslab/cat/wiki/CaSolver)
 
-### Requirements
+
+## Requirements
 
 * Go 1.14+
 
-### Installation
+## Installation
 
 1. Run `go build .` or `go install` to build the `casolver-go` binary. (When using the latter, the binary is placed at $GOPATH/bin).
 
