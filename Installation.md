@@ -1,7 +1,7 @@
 
 # Requirements
 
-## For the machines running the CaTracer:
+## For the machines running the CaTracer
 * For CatBpf:
     * Kernel 5.4+          
     * Go 1.14+
@@ -10,7 +10,7 @@
     * Python 3.8 (with pip support)
     * Strace
 
-## For the machines running the remaining pipeline components:
+## For the machines running the remaining pipeline components
 * For Falcon-Solver:
     * [[ Z3 Theorem Prover | https://github.com/Z3Prover/z3 ]] (make sure that the <code>z3</code> binary is in the environment PATH <code>/usr/bin</code> or <code>/usr/local/bin</code>)
     * Maven 
