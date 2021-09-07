@@ -42,7 +42,7 @@ CaT's components are independent and, therefore, can be leveraged by different p
 
 
 ## Install the [Falcon-Solver](https://github.com/dsrhaslab/cat/wiki/Falcon-Solver) component
-  1. Install [[ falcon-taz | https://github.com/dsrhaslab/cat/wiki/Falcon-Taz ]]:
+  1. Install [[ falcon-taz | https://github.com/dsrhaslab/cat/wiki/Falcon-TAZ-(evenT-trAce-organiZer) ]]:
 
      i.  Go to falcon-taz folder: `cd cat/falcon-taz`
 
