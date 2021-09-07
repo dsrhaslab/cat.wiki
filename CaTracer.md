@@ -4,7 +4,7 @@ CaTracer is the first component of CaT's pipeline, which is responsible for coll
 It runs simultaneously with the targeted system, observing requests from the different components and storing them as events in a log file (CaTlog). 
 
 <p align="center">
-  <img width=150 src="https://github.com/taniaesteves/CAT/blob/contentFalcon/catracer/CATracer-architecture.png">
+  <img width=150 src="https://github.com/dsrhaslab/cat/blob/main/imgs/CaTracer-architecture.png?raw=true">
 </p>
 
 ## Components
