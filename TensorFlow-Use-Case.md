@@ -49,7 +49,7 @@ The results are saved to the `cat-tf/results` directory.
 
 # Content-aware Tracers Evaluation
 
-To access the performance, resource usage, and storage overhead of CaT's tracers at the application critical I/O path, we've evaluated the training workload for the LeNet model for 20 epochs using the ImageNet dataset, with a batch size of 64, while using a single GPU,
+CaT prototype was used to capture TensorFlow’s interactions with the storage medium while reading the ImageNet Large Scale Visual Recognition Challenge 2012 (ILSVRC2012) dataset during the training of the LeNet CNN model, for 20 epochs, with a batch size of 64, and using a single GPU.
 
 ```
 # For vanilla deployment (without tracing):
