@@ -1,4 +1,4 @@
-# Installation and evaluation scripts
+# Installation and evaluation steps
 
 CaT's repository contains the folder [experiments/cat-tf](experiments/cat-tf) with the necessary scripts to install and run the experiments performed with the TensorFlow application. 
 
