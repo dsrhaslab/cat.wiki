@@ -59,7 +59,7 @@ CaT prototype was used to capture TensorFlow’s interactions with the storage m
 ./train-official-model.sh -m lenet -b 64 -e 20 -g 1 -d catbpf
 
 # For CatStrace deployment (tracing with CatStrace):
-./train-official-model.sh -m lenet -b 64 -e 20 -g 1 -d cats trace
+./train-official-model.sh -m lenet -b 64 -e 20 -g 1 -d catstrace
 ```
 
 Each experiment was performed twice (i.e., 2 runs for each deployment).
