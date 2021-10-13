@@ -43,3 +43,17 @@
     </ul>
   </ul>
 </details>
+
+<details open>
+  <summary>Big Data Use Cases</summary>
+  <ul>
+     <li>[[ Overview | Big-Data-Use-Cases#Overview ]]</li>
+     <li>[[ Experimental Environment | Big-Data-Use-Cases#Experimental-Environment ]]</li>
+     <li>[[ Experimental Setups | Big-Data-Use-Cases#Experimental-Setups ]]</li>
+     <li>[[ Use cases | Big-Data-Use-Cases#Use-cases ]]</li>
+     <ul>
+      <li>[[ TensorFlow | Big-Data-Use-Cases#TensorFlow ]]</li>
+      <li>[[ Apache Hadoop | Big-Data-Use-Cases#Apache-Hadoop ]]</li>
+     </ul>
+  </ul>
+</details>
