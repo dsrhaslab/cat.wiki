@@ -24,24 +24,24 @@ Experiments were performed on machines with the following characteristics:
 # Experimental Setups
 
 The experiments included three distinct deployments:
-- *Vanilla*: The application running without tracing tools
-- *CatBpf*: The eBPF-based tracer running simultaneously with the target application and intercepting its events. 
-- *CatStrace*: The Strace-based tracer intercepting application’s events.
+- **Vanilla**: The application running without tracing tools
+- **CatBpf**: The eBPF-based tracer running simultaneously with the target application and intercepting its events. 
+- **CatStrace**: The Strace-based tracer intercepting application’s events.
 
-# Content-aware Tracers Evaluation
+# Use cases
 
-
-
+CaT's evaluation consisted of two types of experiments:
+- **Content-aware Tracers Evaluation**: where we evaluated the performance, resource usage, and storage overhead of CaT, namely of the two supported tracers, at the application's critical I/O path. Also, these experiments were useful to verify how the two different tracers vary in terms of accuracy (number of captured events).
+- **CaT Framework in Action**: where we evaluated what novel insights CaT's content-aware approach can provide.
 
 ## TensorFlow
 
-CaT prototype was used to capture TensorFlow’s interactions with the storage medium while reading the ImageNet Large Scale Visual Recognition Challenge 2012 (ILSVRC2012) dataset during the training of the LeNet CNN model (20 epochs).
+- See [TensorFlow: Installation and evaluation steps](https://github.com/dsrhaslab/cat/wiki/TensorFlow-Use-Case#installation-and-evaluation-scripts) for the instructions to install and prepare the experiments. 
+- See [TensorFlow: Tracers Evaluation](https://github.com/dsrhaslab/cat/wiki/TensorFlow-Use-Case#content-aware-tracers-evaluation) for the instructions to run the _Content-aware Tracers Evaluation_ experiments for the TensorFlow Use Case. 
+- See [TensorFlow: Dataset shuffle]() for the instructions to run the _CaT Framework in Action_ experiments for the TensorFlow Use Case. 
 
-See [tensorflow-tracers-evaluation]() for the instructions to install and run these experiments.
+## Apache Hadoop
 
-## BigDataBench
-
-# CaT Framework in Action
-
-## TensorFlow Dataset shuffle
-## HDFS File replication
+- See [Hadoop: Installation and evaluation steps]() for the instructions to install and prepare the experiments. 
+- See [Hadoop: Tracers Evaluation]() for the instructions to run the _Content-aware Tracers Evaluation_ experiments for the Apache Hadoop Use Case. 
+- See [Hadoop: HDFS File Replication]() for the instructions to run the _CaT Framework in Action_ experiments for the Apache Hadoop Use Case. 
