@@ -1,6 +1,6 @@
 # Installation and evaluation steps
 
-CaT's repository contains the folder [experiments/cat-tf](experiments/cat-tf) with the necessary scripts to install and run the experiments performed with the TensorFlow application. 
+CaT's repository contains the folder [experiments/cat-tf](https://github.com/dsrhaslab/cat/tree/main/experiments/cat-tf) with the necessary scripts to install and run the experiments performed with the TensorFlow application. 
 
 Next, we detail how to download and prepare the ImageNet dataset and how to use CaT to trace the training of the LeNet model. 
 
@@ -20,9 +20,11 @@ When finished, there should be a directory named "tf_records" containing  1152 T
 
 ## How to run
 
-### [Script _"train-official-model.sh"_]()
+### [Script _"train-official-model.sh"_](https://github.com/dsrhaslab/cat/blob/main/experiments/cat-tf/train-official-model.sh)
 
 This script allows to select and train TensorFlow models (ResNet-50, AlexNet, and LeNet) on the ImageNet dataset.
+
+Note: Do not forget to update the file "whitelist.txt" with the correct path to the ImageNet dataset.
 
 #### Options:
 - To specify the model to train, use the flag `-m [model]`:
