@@ -25,14 +25,14 @@ When finished, there should be a directory named "tf_records" containing  1152 T
 This script allows to select and train TensorFlow models (ResNet-50, AlexNet, and LeNet) on the ImageNet dataset.
 
 #### Options:
-- To specify the model to train use the flag `-m [model]`:
+- To specify the model to train, use the flag `-m [model]`:
     - `resnet` for training the ResNet-50 model
     - `alexnet` for training the AlexNet model
     - `lenet` for training the LeNet model
-- To specify the batch size use the flag `-b [batch_size]`.
-- To specify the number of epochs use the flag `-e [number_epochs]`.
-- To specify the number of GPUs use the flag `-e [number_gpus]`.
-- To specify the deployment use the flag `-d [deployment]`:
+- To specify the batch size, use the flag `-b [batch_size]`.
+- To specify the number of epochs, use the flag `-e [number_epochs]`.
+- To specify the number of GPUs, use the flag `-e [number_gpus]`.
+- To specify the deployment, use the flag `-d [deployment]`:
     - `vanilla` for training without tracing
     - `catbpf` for tracing the training with the CatBpf tracer
     - `catstrace` for tracing the training with the CatStrace tracer
