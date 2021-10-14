@@ -38,10 +38,9 @@ CaT's evaluation consisted of two types of experiments:
 
 - See [TensorFlow: Installation and evaluation steps](https://github.com/dsrhaslab/cat/wiki/TensorFlow-Use-Case#installation-and-evaluation-scripts) for the instructions to install and prepare the experiments. 
 - See [TensorFlow: Tracers Evaluation](https://github.com/dsrhaslab/cat/wiki/TensorFlow-Use-Case#content-aware-tracers-evaluation) for the instructions to run the _Content-aware Tracers Evaluation_ experiments for the TensorFlow Use Case. 
-- See [TensorFlow: Dataset shuffle]() for the instructions to run the _CaT Framework in Action_ experiments for the TensorFlow Use Case. 
 
 ## Apache Hadoop
 
-- See [Hadoop: Installation and evaluation steps]() for the instructions to install and prepare the experiments. 
-- See [Hadoop: Tracers Evaluation]() for the instructions to run the _Content-aware Tracers Evaluation_ experiments for the Apache Hadoop Use Case. 
-- See [Hadoop: HDFS File Replication]() for the instructions to run the _CaT Framework in Action_ experiments for the Apache Hadoop Use Case. 
+- See [Hadoop: Installation and evaluation steps](https://github.com/dsrhaslab/cat/wiki/Apache-Hadoop-Use-case#installation-and-evaluation-steps) for the instructions to install and prepare the experiments. 
+- See [Hadoop: Tracers Evaluation](https://github.com/dsrhaslab/cat/wiki/Apache-Hadoop-Use-case#content-aware-tracers-evaluation) for the instructions to run the _Content-aware Tracers Evaluation_ experiments for the Apache Hadoop Use Case. 
+
