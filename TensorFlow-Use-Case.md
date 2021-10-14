@@ -13,7 +13,7 @@ Next, we detail how to download and prepare the ImageNet dataset and how to use 
     - Training images (Task 1 & 2) - ILSVRC2012_img_train.tar - 138GB
     - Validation images (all tasks) - ILSVRC2012_img_val.tar -  6.3GB
 
-3. Convert dataset images to the TFRecord format: ` ./imagenet_to_tfrecord.sh `
+3. Convert dataset images to the TFRecord format: ` ./imagenet_to_tfrecord.sh -e`
 
 When finished, there should be a directory named "tf_records" containing  1152 TFRecords files (1024 for training and 128 for validation), occupying approximately 144 GiB.
 
