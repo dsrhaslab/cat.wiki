@@ -1,6 +1,6 @@
 # Installation and evaluation steps
 
-CaT's repository contains the folder [experiments/cat-hdfs](experiments/cat-hdfs) with the necessary scripts to install and run the experiments performed with the Apache Hadoop application. 
+CaT's repository contains the folder [experiments/cat-hdfs](https://github.com/dsrhaslab/cat/tree/main/experiments/cat-hdfs) with the necessary scripts to install and run the experiments performed with the Apache Hadoop application. 
 
 Next, we detail how to install HDFS and the benchmark BigDataBench, and how to use CaT to trace the activity of the benchmark. 
 
@@ -55,7 +55,7 @@ cloud128 192.168.112.128               <-datanode3
 
 ## How to run
 
-### [Script _"tools/bdb-bayes-run.sh"_]()
+### [Script _"tools/bdb-bayes-run.sh"_](https://github.com/dsrhaslab/cat/blob/main/experiments/cat-hdfs/tools/bdb-bayes-run.sh)
 
 This script allows to run the Naive Bayes algorithm (a classification algorithm used in data mining) with the Ama- zon movie review dataset
 
