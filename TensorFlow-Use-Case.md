@@ -45,21 +45,37 @@ This script allows to select and train TensorFlow models (ResNet-50, AlexNet, an
 
 #### Results:
 
-The results are saved to the `cat-tf/results` directory.
+The results are saved to the `cat-tf/results` directory:
+
+```
+$ tree results
+results/
+└── lenet-bs64-ep2-catbpf-2021_10_13-20_07
+    ├── dstat-2021_10_13-20_07.csv                           <- dstat output 
+    ├── info-lenet-bs64-ep2-catbpf-2021_10_13-20_07.txt      <- experiment information
+    ├── iostat-2021_10_13-20_07.csv                          <- iostat output
+    ├── log-lenet-bs64-ep2-catbpf-2021_10_13-20_07.txt       <- dxperiment output
+    └── nvidia-smi-2021_10_13-20_07.csv                      <- nvidia-smi output
+```
 
 # Content-aware Tracers Evaluation
 
 CaT prototype was used to capture TensorFlow’s interactions with the storage medium while reading the ImageNet Large Scale Visual Recognition Challenge 2012 (ILSVRC2012) dataset during the training of the LeNet CNN model, for 20 epochs, with a batch size of 64, and using a single GPU.
 
+#### For vanilla deployment (without tracing):
 ```
-# For vanilla deployment (without tracing):
 ./train-official-model.sh -m lenet -b 64 -e 20 -g 1 -d vanilla
+```
 
-# For CatBpf deployment (tracing with CatBpf):
+#### For CatBpf deployment (tracing with CatBpf):
+```
 ./train-official-model.sh -m lenet -b 64 -e 20 -g 1 -d catbpf
+```
 
-# For CatStrace deployment (tracing with CatStrace):
+#### For CatStrace deployment (tracing with CatStrace):
+```
 ./train-official-model.sh -m lenet -b 64 -e 20 -g 1 -d catstrace
 ```
+
 
 Each experiment was performed twice (i.e., 2 runs for each deployment).
