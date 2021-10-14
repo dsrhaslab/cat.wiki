@@ -57,7 +57,7 @@ results/
     ├── iostat-2021_10_14-01_07.csv                             <- iostat output
     ├── log-lenet-bs64-ep2-catbpf-2021_10_14-01_07.txt          <- tensorflow output
     ├── nvidia-smi-2021_10_14-01_07.csv                         <- nvidia-smi output
-    └── trace-lenet-bs64-ep2-catbpf-2021_10_14-01_07.json       <- catBpf trace 
+    └── trace-lenet-bs64-ep2-catbpf-2021_10_14-01_07.json       <- catbpf trace 
 ```
 
 # Content-aware Tracers Evaluation
