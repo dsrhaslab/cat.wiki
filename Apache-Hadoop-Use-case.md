@@ -59,7 +59,8 @@ cloud128 192.168.112.128               <-datanode3
 
 This script allows to run the Naive Bayes algorithm (a classification algorithm used in data mining) with the Ama- zon movie review dataset
 
-Note: before starting update the variable at the beginning of the files "tools/bdb-bayes-run.sh" and "tools/hdfs-clean-up.sh".
+Note1: Before starting update the variable at the beginning of the files "tools/bdb-bayes-run.sh" and "tools/hdfs-clean-up.sh".
+Note2: Do not forget to update the file "whitelist.txt" with the correct path to the ImageNet dataset.
 
 #### Arguments:
 - First argument is the name of the function to run: "run_bdb"
