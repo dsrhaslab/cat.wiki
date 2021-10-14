@@ -50,12 +50,14 @@ The results are saved to the `cat-tf/results` directory:
 ```
 $ tree results
 results/
-└── lenet-bs64-ep2-catbpf-2021_10_13-20_07
-    ├── dstat-2021_10_13-20_07.csv                           <- dstat output 
-    ├── info-lenet-bs64-ep2-catbpf-2021_10_13-20_07.txt      <- experiment information
-    ├── iostat-2021_10_13-20_07.csv                          <- iostat output
-    ├── log-lenet-bs64-ep2-catbpf-2021_10_13-20_07.txt       <- dxperiment output
-    └── nvidia-smi-2021_10_13-20_07.csv                      <- nvidia-smi output
+└── lenet-bs64-ep2-catbpf-2021_10_14-01_07
+    ├── catbpf-log-lenet-bs64-ep2-catbpf-2021_10_14-01_07.txt   <- catbpf log
+    ├── dstat-2021_10_14-01_07.csv                              <- dstat output
+    ├── info-lenet-bs64-ep2-catbpf-2021_10_14-01_07.txt         <- experiment information
+    ├── iostat-2021_10_14-01_07.csv                             <- iostat output
+    ├── log-lenet-bs64-ep2-catbpf-2021_10_14-01_07.txt          <- tensorflow output
+    ├── nvidia-smi-2021_10_14-01_07.csv                         <- nvidia-smi output
+    └── trace-lenet-bs64-ep2-catbpf-2021_10_14-01_07.json       <- catBpf trace 
 ```
 
 # Content-aware Tracers Evaluation
