@@ -41,6 +41,7 @@
       <li>[[ Install CaSolver | Getting-Started#Install-the-CaSolver-component ]]</li>
       <li>[[ Install Falcon-Visualizer | Getting-Started#Install-the-Falcon-Visualizer-component ]]</li>
     </ul>
+    <li>[[ CaT-Scripts | CaT-Scripts ]]</li>
   </ul>
 </details>
 
