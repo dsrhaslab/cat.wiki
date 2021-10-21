@@ -57,6 +57,7 @@ The script ["install_cat.sh"]() allows the installation of the different compone
 ./install_cat.sh install_falcon_visualizer
 ```
 
+**Note:** Do not forget to run the command `source ~/.bashrc`. 
 
 # CaT Pipeline Execution Script
 
