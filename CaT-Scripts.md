@@ -1,6 +1,6 @@
 # CaT Installation Script
 
-The script ["install_cat.sh"]() allows the installation of the different components of CaT's pipeline.
+The script ["install_cat.sh"](https://github.com/dsrhaslab/cat/blob/main/cat-scripts/install_cat.sh) allows the installation of the different components of CaT's pipeline.
 
 ### To install all CaT's components 
 - CaTracers, Falcon-Solver, CaSolvers, Falcon-Visualizer:
@@ -61,7 +61,7 @@ The script ["install_cat.sh"]() allows the installation of the different compone
 
 # CaT Pipeline Execution Script
 
-The script ["run_cat_pipeline.sh"]() allows for running the CaT's analysis pipeline for a given input file.
+The script ["run_cat_pipeline.sh"](https://github.com/dsrhaslab/cat/blob/main/cat-scripts/run_cat_pipeline.sh) allows for running the CaT's analysis pipeline for a given input file.
 
 ### How to run:
 
