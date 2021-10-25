@@ -7,13 +7,15 @@ Next, we detail how to download and prepare the ImageNet dataset and how to use 
 
 ## Download and prepare the dataset
 
-1. Go to imagenet dataset directory: ` cd datasets/imagenet `
+1. Go to imagenet dataset directory: ` cd datasets/imagenet/imagenet2012 `
 
 2. Download the training and validation images from the [ImageNet Large Scale Visual Recognition Challenge 2012 dataset](https://image-net.org/challenges/LSVRC/2012/2012-downloads.php):
     - Training images (Task 1 & 2) - ILSVRC2012_img_train.tar - 138GB
     - Validation images (all tasks) - ILSVRC2012_img_val.tar -  6.3GB
 
-3. Convert dataset images to the TFRecord format: ` ./imagenet_to_tfrecord.sh -e`
+3. Go to imagenet dataset directory: ` cd datasets/imagenet `
+
+4. Convert dataset images to the TFRecord format: ` ./imagenet_to_tfrecord.sh -e`
 
 When finished, there should be a directory named "tf_records" containing  1152 TFRecords files (1024 for training and 128 for validation), occupying approximately 144 GiB.
 
