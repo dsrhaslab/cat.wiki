@@ -91,8 +91,8 @@ bdb-bayes-results/
     ├── dstat-run-1G-client-1.csv                              <- dstat output for the running phase
     ├── time-genData-1G-1                                      <- time info for the gen phase 
     ├── time-run-1G-1                                          <- time info for the running phase 
-    ├── trace-genData-1G-client-1.json                         <- catbpf log for the gen phase
-    └── trace-run-1G-client-1.json                             <- catbpf log for the running phase
+    ├── trace-genData-1G-client-1.json                         <- catbpf trace for the gen phase
+    └── trace-run-1G-client-1.json                             <- catbpf trace for the running phase
 ```
 
 # Content-aware Tracers Evaluation
