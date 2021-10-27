@@ -11,7 +11,7 @@ Next, we detail how to install HDFS and the benchmark BigDataBench, and how to u
 
 ## Install HDFS 
 
-2. At "conf-files/hosts" add the hostname and IP of the machines to install the NameNode and the DataNodes.
+1. At "conf-files/hosts" add the hostname and IP of the machines to install the NameNode and the DataNodes.
 ###### Example:
 ```
 cloud124 192.168.112.124               <-namenode  
@@ -22,7 +22,7 @@ cloud128 192.168.112.128               <-datanode3
 
 2. Go to the installation directory: `cd installation`
 
-2. For installing HDFS run the following commands:
+3. For installing HDFS run the following commands:
 
  - For the DataNodes and Client:
 ```
