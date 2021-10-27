@@ -7,6 +7,8 @@ Next, we detail how to download and prepare the ImageNet dataset and how to use 
 
 ## Download and prepare the dataset
 
+#### ImageNet Large Scale Visual Recognition Challenge 2012 dataset
+
 1. Go to imagenet dataset directory: ` cd datasets/imagenet/imagenet2012 `
 
 2. Download the training and validation images from the [ImageNet Large Scale Visual Recognition Challenge 2012 dataset](https://image-net.org/challenges/LSVRC/2012/2012-downloads.php):
@@ -17,8 +19,17 @@ Next, we detail how to download and prepare the ImageNet dataset and how to use 
 
 4. Convert dataset images to the TFRecord format: ` ./imagenet_to_tfrecord.sh -e`
 
-When finished, there should be a directory named "tf_records" containing  1152 TFRecords files (1024 for training and 128 for validation), occupying approximately 144 GiB.
+When finished, there should be a directory "imagenet2012/tf_records" containing  1152 TFRecords files (1024 for training and 128 for validation), occupying approximately 144 GiB.
 
+#### Imagennet Dataset (a subset of 10 easily classified classes from Imagenet)
+
+1. Go to imagenet dataset directory: ` cd datasets/imagenet/`
+
+2. Download the dataset by running the following command: `./download_imagenette.sh`
+
+3. Convert dataset images to the TFRecord format: ` ./imagenet_to_tfrecord.sh -s`
+
+When finished, there should be a directory "imagenette2/tf_records" containing  1152 TFRecords files (1024 for training and 128 for validation), occupying approximately 1.1 GiB.
 
 ## How to run
 
@@ -33,6 +44,7 @@ Note: Do not forget to update the file "whitelist.txt" with the correct path to 
     - `resnet` for training the ResNet-50 model
     - `alexnet` for training the AlexNet model
     - `lenet` for training the LeNet model
+- To process the Imagenette dataset (imagenette2), use the flag `-s`. By default, the script will use the original Imagenet dataset (imagenet2012).
 - To specify the batch size, use the flag `-b [batch_size]`.
 - To specify the number of epochs, use the flag `-e [number_epochs]`.
 - To specify the number of GPUs, use the flag `-e [number_gpus]`.
