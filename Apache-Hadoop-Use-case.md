@@ -4,10 +4,14 @@ CaT's repository contains the folder [experiments/cat-hdfs](https://github.com/d
 
 Next, we detail how to install HDFS and the benchmark BigDataBench, and how to use CaT to trace the activity of the benchmark. 
 
+## Setup environment
+
+1. Update the variables on file "conf-files/vars.sh" and execute the script before running any other script.
+2. Run the command "installation/utils.sh all" to install some required packages. 
 
 ## Install HDFS 
 
-1. At "conf-files/hosts" add the hostname and IP of the machines to install the NameNode and the DataNodes.
+2. At "conf-files/hosts" add the hostname and IP of the machines to install the NameNode and the DataNodes.
 ###### Example:
 ```
 cloud124 192.168.112.124               <-namenode  
@@ -18,9 +22,7 @@ cloud128 192.168.112.128               <-datanode3
 
 2. Go to the installation directory: `cd installation`
 
-3. Update the variables at the beginning of the file "hadoop-distributed-setup.sh".
-
-4. For installing HDFS run the following commands:
+2. For installing HDFS run the following commands:
 
  - For the DataNodes and Client:
 ```
@@ -41,13 +43,9 @@ cloud128 192.168.112.128               <-datanode3
 
 ## Install BigDataBench
 
-1. Update the variables at the beginning of the files "conf-files/bdb/gen_text_data.sh" and "conf-files/bdb/run-bayes.sh"
-
 1. Go to the installation directory: `cd installation`
 
-2. Update the variables at the beginning of the file "install-bigdatabench.sh"
-
-3. For installing BigDataBench run the following command:
+2. For installing BigDataBench run the following command:
 
 ```
 ./install-bigdatabench.sh
@@ -57,10 +55,9 @@ cloud128 192.168.112.128               <-datanode3
 
 ### [Script _"tools/bdb-bayes-run.sh"_](https://github.com/dsrhaslab/cat/blob/main/experiments/cat-hdfs/tools/bdb-bayes-run.sh)
 
-This script allows to run the Naive Bayes algorithm (a classification algorithm used in data mining) with the Ama- zon movie review dataset
+This script allows running the Naive Bayes algorithm (a classification algorithm used in data mining) with the Amazon movie review dataset.
 
-Note1: Before starting update the variable at the beginning of the files "tools/bdb-bayes-run.sh" and "tools/hdfs-clean-up.sh".
-Note2: Do not forget to update the file "whitelist.txt" with the correct path to the ImageNet dataset.
+Note2: Do not forget to update the file "whitelist.txt" with the correct path to the BigDataBench folder.
 
 #### Arguments:
 - First argument is the name of the function to run: "run_bdb"
