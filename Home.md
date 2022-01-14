@@ -25,3 +25,6 @@ Namely, CaT includes the following main components:
 - **Falcon-Solver** combines the events into a global execution trace that preserves causality. This is achieved by *i)* building a symbolic constraint model that encodes the *happens-before* relationships between events, *ii)* using an SMT solver to solve the constraints and assign a logical clock to each event such that all causal dependencies are satisfied. This component is identical to the one provided by the [Falcon project](https://github.com/fntneves/falcon), with the exception of some minor design modifications to support the CaTlog file as input and to include the parsing of storage events metadata.
 - **CaSolver** applies data similarity estimation algorithms to find events that have a high probability of operating over the same data flow. CaSolver was implemented in two different languages: _Go_ (__CaSolver-Go__ - to use when tracing with CatBpf) and _Python_  (__CaSolver-Py__ - to use when tracing with CatStrace).
 - **Falcon-visualizer** draws a space-time diagram that enables the visual analysis of the whole execution. This component is a modified version of the visualizer provided by the [Falcon project](https://github.com/fntneves/falcon).
+
+
+For additional details about CaT, please check our [Middleware'21 paper](https://dl.acm.org/doi/abs/10.1145/3464298.3493396).
