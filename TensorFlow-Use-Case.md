@@ -56,7 +56,7 @@ Note: Do not forget to update the file "whitelist.txt" with the correct path to 
 #### Example:
 
 ```
-./train-official-model.sh -m lenet -b 64 -e 20 -g 1 -t catbpf
+./train-official-model.sh -m lenet -b 64 -e 20 -g 1 -d catbpf
 ```
 
 #### Results:
